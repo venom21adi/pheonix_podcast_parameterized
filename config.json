@@ -1,0 +1,15 @@
+{
+    "common":{
+        "EMBEDDING_PATH" : "C:\\Social\\voices\\Embedding_PATH",
+        "music_file" : "C:\\Social\\Podcast\\Transition_music\\Transition_long.mp3",
+        "images_path" : "C:\\Social\\Source\\FunFacts\\images\\",
+        "font_path" : "C:\\Windows\\Fonts\\arial.ttf",
+        "TARGET_SIZE" : [1920, 1080],
+        "FPS" : 30
+    },
+  
+  "Brief_History_of_Roman_Empire": {
+    "base_path": "C:\\Social\\Podcast\\Source\\Brief_History_of_Roman_Empire",
+    "source_path": "C:\\Social\\Podcast\\Source\\Brief_History_of_Roman_Empire\\chapters"
+  }
+}

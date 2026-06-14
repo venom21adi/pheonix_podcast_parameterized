@@ -1,0 +1,17 @@
+{
+ "run_config": {    
+            "isMetadata": "y",
+            "isVoiceOver": "y",
+            "isTranscribe": "y",
+            "isAudioEpisodes": "y",
+            "isVideoCreation": "y",
+            "isVideoEpisode ": "y",
+            "isImagePrompts": "y",
+            "isImage": "y",
+            "isImageTimeEncoding": "y",
+            "isThumbnailimage": "y",
+            "isGithubPush": "y",
+            "isUpload": "y",
+            "isThumbnail": "y"
+}
+}

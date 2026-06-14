@@ -1,0 +1,36 @@
+[project]
+name = "main"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11, <3.13"
+dependencies = [
+    "accelerate>=1.14.0",
+    "chatterbox-tts>=0.1.7",
+    "diffusers>=0.38.0",
+    "load-dotenv>=0.1.0",
+    "omegaconf>=2.3.1",
+    "openai>=2.41.1",
+    "opencv-python>=4.11.0.86",
+    "peft>=0.19.1",
+    "torch==2.5.1",
+    "torchvision==0.20.1",
+    "transformers>=5.12.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cuda" }
+torchvision = { index = "pytorch-cuda" }
+
+[tool.uv]
+override-dependencies = [
+    "torch==2.5.1",
+    "transformers>=5.12.0",
+    "diffusers>=0.38.0",
+    "safetensors>=0.8.0rc0"
+]
